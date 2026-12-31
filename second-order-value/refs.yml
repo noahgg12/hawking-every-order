@@ -1,0 +1,29 @@
+one:
+  type: article
+  author: Gibson, Noah
+  title: "Hawking radiation of an interacting field at first order"
+  date: 2026
+  url: "https://github.com/noahgg12/hawking-first-order"
+  parent: { type: misc, title: "Preprint on GitHub, not reviewed" }
+every:
+  type: article
+  author: Gibson, Noah
+  title: "Hawking radiation of an interacting field at late times and near null infinity, at every order in the coupling"
+  date: 2026
+  parent: { type: misc, title: "Preprint, not reviewed, in the folder above this paper" }
+hw:
+  type: article
+  title: Existence of local covariant time ordered products of quantum fields in curved spacetime
+  author: ["Hollands, Stefan", "Wald, Robert M."]
+  date: 2002
+  page-range: 309-345
+  serial-number: { doi: 10.1007/s00220-002-0719-y }
+  url: "https://arxiv.org/abs/gr-qc/0111108"
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 231 }
+fr:
+  type: article
+  title: Perturbative construction of models of algebraic quantum field theory
+  author: ["Fredenhagen, K.", "Rejzner, K."]
+  date: 2015
+  url: "https://arxiv.org/abs/1503.07814"
+  parent: { type: misc, title: "arXiv:1503.07814" }

@@ -1,0 +1,171 @@
+hawking:
+  type: article
+  title: Particle creation by black holes
+  author: Hawking, S. W.
+  date: 1975
+  page-range: 199
+  serial-number: { doi: 10.1007/BF02345020 }
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 43 }
+fh:
+  type: article
+  title: On the derivation of Hawking radiation associated with the formation of a black hole
+  author: ["Fredenhagen, K.", "Haag, R."]
+  date: 1990
+  page-range: 273
+  serial-number: { doi: 10.1007/BF02096757 }
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 127 }
+g2:
+  type: web
+  title: "Open Quantum Problems, problem G2: Hawking effect for interacting fields"
+  url: { value: "https://openquantumproblems.com/p/G2", date: 2026-12-30 }
+one:
+  type: article
+  author: Gibson, Noah
+  title: "Hawking radiation of an interacting field at first order"
+  date: 2026
+  url: "https://github.com/noahgg12/hawking-first-order"
+  parent: { type: misc, title: "Preprint on GitHub, not reviewed" }
+two:
+  type: article
+  author: Gibson, Noah
+  title: "Hawking radiation of an interacting field at second order: control at late times"
+  date: 2026
+  url: "https://github.com/noahgg12/hawking-second-order"
+  parent: { type: misc, title: "Preprint on GitHub, not reviewed" }
+hw1:
+  type: article
+  title: Local Wick polynomials and time ordered products of quantum fields in curved spacetime
+  author: ["Hollands, S.", "Wald, R. M."]
+  date: 2001
+  page-range: 289
+  url: "https://arxiv.org/abs/gr-qc/0103074"
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 223 }
+hw2:
+  type: article
+  title: Existence of local covariant time ordered products of quantum fields in curved spacetime
+  author: ["Hollands, Stefan", "Wald, Robert M."]
+  date: 2002
+  page-range: 309-345
+  serial-number: { doi: 10.1007/s00220-002-0719-y }
+  url: "https://arxiv.org/abs/gr-qc/0111108"
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 231 }
+hwt:
+  type: article
+  title: Conservation of the stress tensor in perturbative interacting quantum field theory in curved spacetimes
+  author: ["Hollands, S.", "Wald, R. M."]
+  date: 2005
+  page-range: 227
+  url: "https://arxiv.org/abs/gr-qc/0404074"
+  parent: { type: periodical, title: Rev. Math. Phys., volume: 17 }
+dmp:
+  type: article
+  title: Rigorous construction and Hadamard property of the Unruh state in Schwarzschild spacetime
+  author: ["Dappiaggi, C.", "Moretti, V.", "Pinamonti, N."]
+  date: 2011
+  page-range: 355
+  url: "https://arxiv.org/abs/0907.1034"
+  parent: { type: periodical, title: Adv. Theor. Math. Phys., volume: 15 }
+tataru:
+  type: article
+  title: Local decay of waves on asymptotically flat stationary space-times
+  author: Tataru, D.
+  date: 2013
+  page-range: 361
+  url: "https://arxiv.org/abs/0910.5290"
+  parent: { type: periodical, title: Amer. J. Math., volume: 135 }
+nash:
+  type: article
+  title: Decomposition of finite graphs into forests
+  author: Nash-Williams, C. St. J. A.
+  date: 1964
+  page-range: 12
+  serial-number: { doi: 10.1112/jlms/s1-39.1.12 }
+  parent: { type: periodical, title: J. London Math. Soc., volume: 39 }
+duch:
+  type: article
+  title: Weak adiabatic limit in quantum field theories with massless particles
+  author: Duch, P.
+  date: 2018
+  page-range: 875-935
+  serial-number: { doi: 10.1007/s00023-018-0652-z }
+  parent: { type: periodical, title: Ann. Henri Poincaré, volume: 19 }
+hormander:
+  type: book
+  title: The Analysis of Linear Partial Differential Operators I
+  author: Hörmander, L.
+  date: 1983
+  publisher: Springer
+bm:
+  type: article
+  title: Einstein A and B coefficients for a black hole
+  author: ["Bekenstein, J. D.", "Meisels, A."]
+  date: 1977
+  page-range: 2775-2781
+  serial-number: { doi: 10.1103/PhysRevD.15.2775 }
+  parent: { type: periodical, title: Phys. Rev. D, volume: 15 }
+lu:
+  type: article
+  title: Effects of a λφ⁴ interaction on black-hole evaporation in two dimensions
+  author: ["Leahy, D. A.", "Unruh, W. G."]
+  date: 1983
+  page-range: 694-702
+  serial-number: { doi: 10.1103/PhysRevD.28.694 }
+  parent: { type: periodical, title: Phys. Rev. D, volume: 28 }
+gp:
+  type: article
+  title: Black holes and thermal Green functions
+  author: ["Gibbons, G. W.", "Perry, M. J."]
+  date: 1978
+  page-range: 467-494
+  serial-number: { doi: 10.1098/rspa.1978.0022 }
+  parent: { type: periodical, title: Proc. R. Soc. Lond. A, volume: 358 }
+jac:
+  type: article
+  title: A note on Hartle-Hawking vacua
+  author: Jacobson, T.
+  date: 1994
+  page-range: R6031
+  url: "https://arxiv.org/abs/gr-qc/9407022"
+  parent: { type: periodical, title: Phys. Rev. D, volume: 50 }
+uw:
+  type: article
+  title: Acceleration radiation in interacting field theories
+  author: ["Unruh, W. G.", "Weiss, N."]
+  date: 1984
+  page-range: 1656-1662
+  serial-number: { doi: 10.1103/PhysRevD.29.1656 }
+  parent: { type: periodical, title: Phys. Rev. D, volume: 29 }
+sanders:
+  type: article
+  title: On the construction of Hartle-Hawking-Israel states across a static bifurcate Killing horizon
+  author: Sanders, K.
+  date: 2013
+  url: "https://arxiv.org/abs/1310.5537"
+  parent: { type: misc, title: "arXiv:1310.5537" }
+dfp:
+  type: article
+  title: On the stability of KMS states in perturbative algebraic quantum field theories
+  author: ["Drago, N.", "Faldino, F.", "Pinamonti, N."]
+  date: 2016
+  url: "https://arxiv.org/abs/1609.01124"
+  parent: { type: misc, title: "arXiv:1609.01124" }
+bz:
+  type: article
+  title: Renormalization of Feynman amplitudes and parametric integral representation
+  author: ["Bergère, M. C.", "Zuber, J. B."]
+  date: 1974
+  page-range: 113-140
+  serial-number: { doi: 10.1007/BF01646611 }
+  parent: { type: periodical, title: Commun. Math. Phys., volume: 35 }
+gms:
+  type: article
+  title: Universality of the Unruh state
+  author: ["Gralla, S. E.", "Mizuno, M.", "Salamat, S."]
+  date: 2026
+  url: "https://arxiv.org/abs/2612.17146"
+value:
+  type: article
+  author: Gibson, Noah
+  title: "How much an interaction changes the luminosity of a black hole: second order"
+  date: 2026
+  parent: { type: misc, title: "Preprint, not reviewed, in the folder second-order-value next to this paper" }
